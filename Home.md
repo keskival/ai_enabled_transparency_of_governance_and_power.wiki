@@ -10,3 +10,6 @@ Several directions have been recognized and are independently pursued:
 - [[Other Related Initiatives and Projects]]
 - [[Relevant Links and General Materials]]
 
+Links to the community on other platforms:
+- [Facebook group](https://www.facebook.com/groups/986349842236271)
+- [Discord invite](https://discord.gg/9WESz4zAaH)
