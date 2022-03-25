@@ -1,4 +1,5 @@
 ## Other Related Projects
+- [Augmented Democracy](https://www.peopledemocracy.com/): "Augmented Democracy (AD) is the idea of using digital twins to expand the ability of people to participate directly in a large volume of democratic decisions."
 - [A simulation environment - Metaethnic Frontier Theory](https://www.paulkanyuk.com/cliodynamics): "This project implements a spatial simulation​ of Peter Turchin's Metaethnic Frontier Theory, as described in his book, Historical Dynamics."
 - [Civic - An Online Hub for Causes](https://news.ycombinator.com/item?id=30701377): "an online platform that connects people to causes in their area."
 - [AI, Media and Democracy Lab](https://www.aim4dem.nl/): "We are an Ethical Legal Societal laboratory focused on the implications of AI for Media and Democracy."
