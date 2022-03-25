@@ -21,7 +21,6 @@ Let's do this a small step at a time and produce substantial, irrevocable progre
 Several directions have been recognized and are independently pursued:
 - [[Quantifying Corruption]]
 - [[Societal Simulation]]
-- [[Other Related Initiatives and Projects]]
 - [[Relevant Links and General Materials]]
 
 ## Other Platforms
