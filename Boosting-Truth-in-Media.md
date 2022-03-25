@@ -12,6 +12,6 @@ Media is affected by boosting and filtering. The main question is what content t
 
 There are definite risks in centralizing the determination of what is truthful and what is not. It also assumes that the information to determine the validity of content is available to the central actor.
 
-Most social media platforms nowadays boost paid content, and block content against their community guidelines. Paid content is further personalized to different users, but blocks, filters and deboosts are not. People can personally block other people they have problems with, but this remains an ineffective method for any larger scale disinformation campaigns.
+Most social media platforms nowadays boost paid content, and block content which is against their centralized community guidelines. Paid content is further personalized to different users, but blocks, filters and deboosts are not. People can personally block other people they have problems with, but this remains an ineffective method for any larger scale disinformation campaigns.
 
 What if people could algorithmically delegate the decisions of boosting and filtering to other people, experts or institutions they share values with? It shouldn't be the platform provider making these decisions in behalf of their users. The users should be in control of their media, whether that means advertisement preferences or value-based filters.
