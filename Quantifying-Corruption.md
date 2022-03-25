@@ -5,6 +5,8 @@
 
 To measure and control corruption in societies, we need a quantifiable definition for it.
 
+Transparency International further quantifies corruption by perception based index, Corruption Perceptions Index (CPI). This is otherwise very nice, but as it is perception based it is not very amenable to simulations and automatic measurement or control.
+
 From the machine intelligence perspective one definition which generalizes the idea of corruption is based on control and sensitivity theory. We can make an assumption that a healthy democratic society is guided by a free flow of truthful information, and makes decisions in the interests of the people. Divergence from this would be defined as corruption.
 
 From control theoretic perspective we can raise a question of who controls the society. We model the society as a decision-making system exercising material power which is controlled by diverse interests.
