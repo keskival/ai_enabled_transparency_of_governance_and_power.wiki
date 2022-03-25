@@ -5,7 +5,7 @@
 
 To measure and control corruption in societies, we need a quantifiable definition for it.
 
-[Transparency International](https://www.transparency.org) further quantifies corruption by perception based index, Corruption Perceptions Index (CPI). This is otherwise very nice, but as it is perception based it is not very amenable to simulations and automatic measurement or control.
+[Transparency International](https://www.transparency.org) further quantifies corruption by a complex perception based index, Corruption Perceptions Index (CPI). This is otherwise very nice, but as it is perception based it is not very amenable to simulations and automatic measurement or control.
 
 Generally speaking the first generation of corruption indicators are based on experts' perception, and the second generation of indicators are based on surveys. This work belongs to the third generation, allowing automatic estimation, simulation and optimal control.
 
