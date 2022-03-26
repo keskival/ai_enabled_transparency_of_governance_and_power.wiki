@@ -23,7 +23,7 @@ Several directions have been recognized and are independently pursued:
 - [[Societal Simulation]]
 - [[Boosting Truth in Media]]
 - [[Certification for Organizations of Accountability and Transparency]]
-- [[Existing ML/Data Journalism/OPSEC Tools and Datasets]]
+- [[Existing ML/Data Journalism/OSINT Tools and Datasets]]
 - [[GDPR for Tasks Carried Out in Public Interest]]
 - [[Relevant Links and General Materials]]
 
