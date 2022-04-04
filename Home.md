@@ -14,6 +14,8 @@ The powerful telescopes of AI are generally pointed towards the masses allowing 
 
 This fundamental asymmetry needs to be fixed. Who will fix it if not us? What we cannot do, we must find others who can. Where we lack access to make a change, we find people who have that access.
 
+We need to turn the telescopes of AI towards the few and the powerful.
+
 Let's do this a small step at a time and produce substantial, irrevocable progress while doing it. Most importantly, let's have fun and create new connections.
 
 ## Exploration
