@@ -5,6 +5,7 @@
 - [Civic - An Online Hub for Causes](https://news.ycombinator.com/item?id=30701377): "an online platform that connects people to causes in their area."
 - [AI, Media and Democracy Lab](https://www.aim4dem.nl/): "We are an Ethical Legal Societal laboratory focused on the implications of AI for Media and Democracy."
 - [SufficientFacts](https://twitter.com/atanasovapepa/status/1511624651126067202): "We propose a new diagnostic dataset, SufficientFacts, and a novel data augmentation strategy for contrastive self-learning of missing evidence."
+- [A dataset for identifying misinformation spreaders and political bias](https://twitter.com/flora_sakketou/status/1511630001522814977): "a dataset for identifying misinformation spreaders, containing 3.4M Reddit posts from over 4K users, with fine-grained labels describing the users' credibility and political bias."
 
 ## General Links and Articles
 
