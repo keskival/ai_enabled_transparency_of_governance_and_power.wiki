@@ -6,6 +6,7 @@
 - [AI, Media and Democracy Lab](https://www.aim4dem.nl/): "We are an Ethical Legal Societal laboratory focused on the implications of AI for Media and Democracy."
 - [SufficientFacts](https://twitter.com/atanasovapepa/status/1511624651126067202): "We propose a new diagnostic dataset, SufficientFacts, and a novel data augmentation strategy for contrastive self-learning of missing evidence."
 - [A dataset for identifying misinformation spreaders and political bias](https://twitter.com/flora_sakketou/status/1511630001522814977): "a dataset for identifying misinformation spreaders, containing 3.4M Reddit posts from over 4K users, with fine-grained labels describing the users' credibility and political bias."
+- [New research shows what it takes to make society change for the better](https://phys.org/news/2022-04-society.html): "They created a mathematical model using an innovative combination of epidemiological and evolutionary techniques, which simulates a society where agents live in groups and adopt the beneficial behavior of peers—behavior that, given the right conditions, can spread virally, but not if the institutional costs are too high."
 
 ## General Links and Articles
 
