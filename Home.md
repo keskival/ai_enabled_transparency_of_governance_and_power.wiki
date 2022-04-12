@@ -6,7 +6,7 @@ As the community is still finding its form, we will use this Wiki as a place to 
 
 ## Motivation
 
-Why do we want AI tools to enable transparency in power instead of enabling cementing power structures and enabling autocrats?
+Why do we want AI tools to enable transparency in power instead of cementing power structures and enabling autocrats?
 
 If we let things go on on the organic path of least resistance, these technologies will not empower the people into a prosperous future, but instead they will be used to pacify and restrict the power of the people and all avenues people might still have to make any social change.
 
