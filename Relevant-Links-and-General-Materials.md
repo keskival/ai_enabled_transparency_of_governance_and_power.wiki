@@ -7,6 +7,7 @@
 - [SufficientFacts](https://twitter.com/atanasovapepa/status/1511624651126067202): "We propose a new diagnostic dataset, SufficientFacts, and a novel data augmentation strategy for contrastive self-learning of missing evidence."
 - [A dataset for identifying misinformation spreaders and political bias](https://twitter.com/flora_sakketou/status/1511630001522814977): "a dataset for identifying misinformation spreaders, containing 3.4M Reddit posts from over 4K users, with fine-grained labels describing the users' credibility and political bias."
 - [New research shows what it takes to make society change for the better](https://phys.org/news/2022-04-society.html): "They created a mathematical model using an innovative combination of epidemiological and evolutionary techniques, which simulates a society where agents live in groups and adopt the beneficial behavior of peers—behavior that, given the right conditions, can spread virally, but not if the institutional costs are too high."
+- [The Consilience Project](https://consilienceproject.org/endgames-of-bad-communication/): "Restoring public trust in good faith communications is possible. But it requires both a cultural shift toward civic virtues and a redesign of the technologies and social processes that structure civic discourse."
 
 ## General Links and Articles
 
