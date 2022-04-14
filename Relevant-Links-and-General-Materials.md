@@ -9,6 +9,10 @@
 - [New research shows what it takes to make society change for the better](https://phys.org/news/2022-04-society.html): "They created a mathematical model using an innovative combination of epidemiological and evolutionary techniques, which simulates a society where agents live in groups and adopt the beneficial behavior of peers—behavior that, given the right conditions, can spread virally, but not if the institutional costs are too high."
 - [The Consilience Project](https://consilienceproject.org/endgames-of-bad-communication/): "Restoring public trust in good faith communications is possible. But it requires both a cultural shift toward civic virtues and a redesign of the technologies and social processes that structure civic discourse."
 
+## Papers
+
+- [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4053795](Machine Learning the Gravity Equation for International Trade): "In this work we apply modern ML methods to gravity models of pairwise interactions in international economics."
+
 ## General Links and Articles
 
 - [OECD.AI: Policy Observatory](https://oecd.ai/en/ai-principles): "The OECD AI Principles promote use of AI that is innovative and trustworthy and that respects human rights and democratic values."
