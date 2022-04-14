@@ -11,7 +11,7 @@
 
 ## Papers
 
-- [https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4053795](Machine Learning the Gravity Equation for International Trade): "In this work we apply modern ML methods to gravity models of pairwise interactions in international economics."
+- [Machine Learning the Gravity Equation for International Trade](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4053795): "In this work we apply modern ML methods to gravity models of pairwise interactions in international economics."
 
 ## General Links and Articles
 
