@@ -12,6 +12,7 @@
 ## Papers
 
 - [Machine Learning the Gravity Equation for International Trade](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4053795): "In this work we apply modern ML methods to gravity models of pairwise interactions in international economics."
+- [Contrasting social and non-social sources of predictability in human mobility](https://www.nature.com/articles/s41467-022-29592-y): "individuals sharing data via mobile applications may be providing actionable information on themselves as well as others whose data are absent."
 
 ## General Links and Articles
 
