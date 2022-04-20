@@ -29,6 +29,20 @@ Several directions have been recognized and are independently pursued:
 - [[GDPR for Tasks Carried Out in Public Interest]]
 - [[Relevant Links and General Materials]]
 
+## How to Contribute?
+
+This wiki is editable by all. Take initiative! Come to Discord to chat with us.
+
+Start your own project and link to it from here, making it a part of the same umbrella.
+
+Don't expect people to tell you what to do. That said, we have some priorities:
+- Invite people who are in correct places in the society to support this initiative. Politicians, bureaucrats, democracy activists, philantropists, researchers, journalists.
+- Construct a subproject which interests you and you can take charge of.
+- Take part in any of the existing subprojects in the wiki as per your interests and capacity to contribute.
+- Search engine ranking is always good, so writing blog articles or even better, news articles about this initiative linking to it would be extremely helpful.
+- Take initiative.
+- Have fun.
+
 ## Other Platforms
 
 Links to the community on other platforms:
