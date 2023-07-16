@@ -10,6 +10,7 @@
 - [AI, Media and Democracy Lab](https://www.aim4dem.nl/): "We are an Ethical Legal Societal laboratory focused on the implications of AI for Media and Democracy."
 - [New research shows what it takes to make society change for the better](https://phys.org/news/2022-04-society.html): "They created a mathematical model using an innovative combination of epidemiological and evolutionary techniques, which simulates a society where agents live in groups and adopt the beneficial behavior of peers—behavior that, given the right conditions, can spread virally, but not if the institutional costs are too high."
 - [The Consilience Project](https://consilienceproject.org/endgames-of-bad-communication/): "Restoring public trust in good faith communications is possible. But it requires both a cultural shift toward civic virtues and a redesign of the technologies and social processes that structure civic discourse."
+- [The Encyclopedia of World Problems and Human Potential](https://uia.org/encyclopedia): "... the Encyclopedia is uniquely positioned to bring focus to the complex and expansive sphere of global issues and their interconnected nature."
 
 ## Papers
 
