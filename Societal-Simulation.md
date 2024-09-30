@@ -2,7 +2,7 @@ To develop machine learning and machine intelligence models, we would benefit gr
 
 [Cliodynamics](https://en.m.wikipedia.org/wiki/Cliodynamics) is study of long term historical data from societies in a mathematical predictive setting.
 
-## Common Adaptive Model of the State (CAMS) Framework
+## Common Adaptive Model of the State / Catch All Network (CAMS-CAN) Framework
 
 This is a GPT model instruction set created by [Kari Freyr McKern Sydney](https://www.linkedin.com/in/karimckern).
 
@@ -59,4 +59,3 @@ The rise of political figures like Donald Trump can be explained by analyzing th
 
 In summary, Trump's rise is a result of elite fragmentation, proletariat mobilization, cultural discontent, and the erosion of public discourse, set against a backdrop of economic and social uncertainty. His appeal can be understood as a response to imbalances in the societal nodes and their interactions.
 ```
-
