@@ -4,7 +4,9 @@ To develop machine learning and machine intelligence models, we would benefit gr
 
 ## Common Adaptive Model of the State (CAMS) Framework
 
-This is a GPT model instruction set by Kari Freyr McKern Sydney.
+This is a GPT model instruction set created by [Kari Freyr McKern Sydney](https://www.linkedin.com/in/karimckern).
+
+The whole parametrization of the GPT is [here](https://github.com/keskival/ai_enabled_transparency_of_governance_and_power/blob/main/CAMS/parameters.txt).
 
 The **CAMS (Common Adaptive Model of the State) framework** provides a unique way of understanding how societies function by looking at the various centers of power, or "nodes," that interact to maintain stability and resilience. Think of it like observing the organs in a living body: each has its own role, but the health of the body depends on how well they work together. Here's how this model can be useful to a layperson:
 
