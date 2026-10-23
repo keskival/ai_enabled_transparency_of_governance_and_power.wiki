@@ -1,6 +1,9 @@
 ## Books / Recommended Reading
 - [The Transparent Society by David Brin](https://en.m.wikipedia.org/wiki/The_Transparent_Society)
 
+## Datasets
+- [The Peace Observatory, a new global dataset that captures over 10,000 rounds of peace negotiations in interstate, intrastate, and non-state conflicts between 1989 and 2023](https://journals.sagepub.com/doi/10.1177/00220027261490806)
+
 ## Other Related Projects
 - [AI Identifies 160 Possible 'Crews' of Criminal Cops in Chicago](https://www.vice.com/en/article/93bpb7/ai-identifies-160-possible-crews-of-criminal-cops-in-chicago): "A new study has used machine learning to identify over 100 possible 'crews' of officers in the Chicago Police Department responsible for a disproportionate share of police misconduct and violence."
 - [AI, Democracy and Self-Determination - Umeå University research project](https://www.umu.se/en/research/projects/ai-democracy-and-self-determination/): "... we aim to investigate the impact of AI systems on self-determination and on democratic processes and values."
